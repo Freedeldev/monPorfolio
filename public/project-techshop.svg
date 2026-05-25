@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-label="Visuel TechShop Africa">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="960" y1="0" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f1418"/>
+      <stop offset=".55" stop-color="#13252c"/>
+      <stop offset="1" stop-color="#102017"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="180" x2="820" y1="120" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#20b2a6"/>
+      <stop offset=".54" stop-color="#4f8cff"/>
+      <stop offset="1" stop-color="#f5a623"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <path d="M0 122h960M0 242h960M0 362h960M0 482h960M120 0v600M240 0v600M360 0v600M480 0v600M600 0v600M720 0v600M840 0v600" stroke="#ffffff" stroke-opacity=".06"/>
+  <rect x="116" y="92" width="728" height="416" rx="24" fill="#141a1f" stroke="#9aacbc" stroke-opacity=".22"/>
+  <rect x="154" y="132" width="312" height="246" rx="18" fill="#1a2329" stroke="#20b2a6" stroke-opacity=".4"/>
+  <path d="M219 244h183l-24 86H244l-25-86Z" fill="#20b2a6" fill-opacity=".18" stroke="url(#accent)" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M246 219h23l18 25M399 219h-23l-18 25" stroke="#f5a623" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="270" cy="353" r="13" fill="#4f8cff"/>
+  <circle cx="352" cy="353" r="13" fill="#4f8cff"/>
+  <rect x="504" y="148" width="250" height="30" rx="15" fill="#20b2a6"/>
+  <rect x="504" y="204" width="184" height="18" rx="9" fill="#9aacbc" fill-opacity=".42"/>
+  <rect x="504" y="238" width="224" height="18" rx="9" fill="#9aacbc" fill-opacity=".28"/>
+  <rect x="504" y="292" width="120" height="46" rx="10" fill="#f5a623"/>
+  <rect x="638" y="292" width="116" height="46" rx="10" fill="#20b2a6" fill-opacity=".9"/>
+  <rect x="504" y="390" width="250" height="64" rx="14" fill="#0f1418" stroke="#4f8cff" stroke-opacity=".42"/>
+  <path d="M528 423h70M623 423h88" stroke="#f3f6f8" stroke-width="10" stroke-linecap="round" opacity=".82"/>
+  <text x="156" y="462" fill="#f3f6f8" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800">TechShop Africa</text>
+  <text x="156" y="492" fill="#95a0aa" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">E-commerce PHP, Mobile Money, QR sécurisé</text>
+</svg>

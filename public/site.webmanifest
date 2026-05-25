@@ -1,0 +1,16 @@
+{
+  "name": "Freedel AVOCE Portfolio",
+  "short_name": "Freedel",
+  "description": "Portfolio de Freedel AVOCE, développeur web junior au Bénin.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1418",
+  "theme_color": "#0f1418",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "96x96",
+      "type": "image/svg+xml"
+    }
+  ]
+}
