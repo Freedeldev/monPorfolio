@@ -32,6 +32,7 @@ export type SkillGroup = {
   title: string
   icon: IconName
   badge?: string
+  description?: string
   skills: SkillItem[]
 }
 
@@ -43,6 +44,8 @@ export type Project = {
   tech: string[]
   liveUrl?: string
   sourceUrl?: string
+  status?: string
+  focus?: string
 }
 
 export type Service = {
@@ -51,72 +54,89 @@ export type Service = {
   icon: IconName
 }
 
+export type JourneyStep = {
+  title: string
+  period: string
+  description: string
+  signal: string
+}
+
 export const portfolio = {
   identity: {
     fullName: 'AVOCE Freedel Santa-Cruz Vitaly',
     displayName: 'Freedel AVOCE',
     handle: '@freedelcode',
-    initials: 'FC',
+    initials: 'FA',
     role: 'Développeur Web Junior',
     location: 'Abomey-Calavi, Bénin',
     school: 'HECM, Calavi',
     education: 'Licence 2 Informatique',
     diploma: 'BAC série C, CEG1 Allada, 2021',
     headline:
-      'Développeur web junior au Bénin, passionné par le cloud et la cybersécurité.',
+      'Développeur web junior au Bénin, orienté Linux, cloud engineering et cybersécurité.',
+    slogan:
+      'Je transforme des idées en produits web rapides, utiles et prêts à évoluer.',
     intro:
-      'Je construis des solutions web modernes, utiles et maintenables, tout en renforçant mes bases en systèmes, cloud AWS et cybersécurité.',
+      'Je conçois des interfaces modernes, des backends simples à maintenir et des environnements Linux propres, avec une trajectoire claire vers le cloud et la sécurité.',
   },
   profile: [
-    { label: 'Formation', value: 'Licence 2 Informatique — HECM' },
+    { label: 'Formation', value: 'Licence 2 Informatique - HECM' },
     { label: 'Localisation', value: 'Abomey-Calavi, Bénin' },
     { label: 'Statut', value: 'Étudiant & développeur freelance' },
-    { label: 'Langues', value: 'Français, Anglais' },
-    { label: 'Spécialités', value: 'Web, PHP, React, Linux' },
+    { label: 'Langues', value: 'Français, Anglais technique' },
+    { label: 'Direction', value: 'Cloud engineering & cybersécurité' },
   ],
   seo: {
     url: 'https://freedelcode.vercel.app/',
     title:
-      'Freedel AVOCE | Développeur Web Junior, Cloud & Cybersécurité',
+      'Freedel AVOCE | Développeur Web, Linux, Cloud & Cybersécurité',
     description:
-      'Portfolio de Freedel AVOCE, développeur web junior au Bénin, spécialisé PHP, JavaScript, React, MySQL, Linux, cloud AWS et cybersécurité en apprentissage.',
+      'Portfolio premium de Freedel AVOCE, développeur web junior au Bénin, spécialisé React, TypeScript, PHP, Linux, réseaux, cloud et cybersécurité en progression.',
     keywords:
-      'Freedel AVOCE, freedelcode, développeur web Bénin, portfolio développeur, PHP, JavaScript, React, MySQL, AWS, cybersécurité, HECM Calavi',
+      'Freedel AVOCE, freedelcode, développeur web Bénin, React, TypeScript, PHP, Linux, cloud engineering, AWS, cybersécurité, freelance, HECM Calavi',
   },
   nav: [
     { label: 'Accueil', href: '#home' },
     { label: 'À propos', href: '#about' },
-    { label: 'Parcours', href: '#parcours' },
-    { label: 'Compétences', href: '#skills' },
+    { label: 'Skills', href: '#skills' },
     { label: 'Projets', href: '#projects' },
-    { label: 'Services', href: '#services' },
+    { label: 'Journey', href: '#journey' },
     { label: 'Contact', href: '#contact' },
   ],
-  roles: ['Développeur Web', 'Futur Ingénieur Cloud', 'Passionné Cybersécurité'],
-  techBadges: ['PHP', 'JavaScript', 'React', 'Linux', 'MySQL', 'AWS'],
+  roles: [
+    'Développeur web React & PHP',
+    'Linux learner orienté systèmes',
+    'Futur cloud & security engineer',
+  ],
+  techBadges: ['React', 'TypeScript', 'PHP', 'Linux', 'Réseaux', 'AWS'],
   stats: [
-    { value: '3+', label: 'Projets réalisés', icon: 'briefcase' as IconName },
-    { value: '1', label: 'Site client en ligne', icon: 'globe' as IconName },
-    { value: '2', label: 'Mois de stage pro', icon: 'award' as IconName },
-    { value: 'L2', label: 'Informatique HECM', icon: 'graduation' as IconName },
+    { value: '3+', label: 'Projets web livrés', icon: 'briefcase' as IconName },
+    { value: '6', label: 'Domaines techniques suivis', icon: 'cloud' as IconName },
+    { value: '2 mois', label: 'Stage en environnement pro', icon: 'award' as IconName },
+    { value: '24/7', label: 'Curiosité systèmes', icon: 'terminal' as IconName },
+  ],
+  githubStats: [
+    { label: 'Stack active', value: 'React / PHP / Linux' },
+    { label: 'Objectif 2026', value: 'AWS + Sécurité' },
+    { label: 'Mode actuel', value: 'Available for freelance' },
   ],
   aboutHighlights: [
     {
-      title: 'Développement orienté produit',
+      title: 'Produit web crédible',
       description:
-        'Sites vitrines, portfolios et plateformes e-commerce avec une attention portée à la clarté, la performance et l’expérience utilisateur.',
+        'Interfaces rapides, responsive et propres, pensées pour inspirer confiance aux visiteurs et convertir les prospects.',
       icon: 'code' as IconName,
     },
     {
-      title: 'Culture système',
+      title: 'Culture Linux & systèmes',
       description:
-        'Progression active sur Linux, Git, architecture serveur et fondamentaux cloud pour mieux comprendre les applications de bout en bout.',
+        'Progression régulière sur Ubuntu Server, lignes de commande, permissions, services, déploiement et automatisation.',
       icon: 'terminal' as IconName,
     },
     {
-      title: 'Sécurité & bonnes pratiques',
+      title: 'Vision cloud & sécurité',
       description:
-        'Apprentissage des bases de sécurité applicative, de la signature de données et de la protection des systèmes.',
+        'Montée en compétence sur l’architecture cloud, les réseaux, les bases de sécurité applicative et la fiabilité opérationnelle.',
       icon: 'shield' as IconName,
     },
   ],
@@ -125,136 +145,228 @@ export const portfolio = {
       title: 'BAC série C',
       period: '2021',
       bullets: [
-        'Obtenue au CEG1 Allada',
-        'Orientation vers les sciences et la rigueur académique',
+        'Obtenu au CEG1 Allada',
+        'Base scientifique, logique et rigueur de travail',
       ],
       icon: 'graduation',
     },
     {
-      title: 'Licence 1 — Informatique | HECM',
-      period: '2024 – 2025',
+      title: 'Licence 1 Informatique - HECM',
+      period: '2024 - 2025',
       bullets: [
-        'Bases solides en programmation et développement web',
-        'Introduction aux réseaux informatiques',
+        'Bases solides en algorithmique, web et programmation',
+        'Premiers projets académiques et personnels',
       ],
       icon: 'graduation',
     },
     {
-      title: 'Stage — BETA2-AFRIQUE TECHNOLOGIES',
+      title: 'Stage - BETA2-AFRIQUE TECHNOLOGIES',
       period: '2025',
       bullets: [
         'Stage professionnel de 2 mois en développement web et mobile',
-        'Participation à des projets concrets en environnement pro',
+        'Collaboration sur des besoins réels avec contraintes de livraison',
       ],
       icon: 'briefcase',
     },
     {
-      title: 'Licence 2 — Informatique | HECM',
-      period: '2025 – Présent',
+      title: 'Licence 2 Informatique - HECM',
+      period: '2025 - Présent',
       bullets: [
-        'Approfondissement en développement logiciel',
-        'Projets académiques et personnels en cours',
+        'Approfondissement logiciel, systèmes et réseaux',
+        'Construction d’un positionnement cloud et cybersécurité',
       ],
       icon: 'graduation',
     },
   ] satisfies TimelineEntry[],
+  journey: [
+    {
+      title: 'Linux foundations',
+      period: 'Étape 01',
+      description:
+        'Terminal, filesystem, permissions, packages, services systemd et administration Ubuntu Server.',
+      signal: 'Comprendre la machine avant de déployer.',
+    },
+    {
+      title: 'Développement web',
+      period: 'Étape 02',
+      description:
+        'Sites vitrines, e-commerce, interfaces React et backends PHP/MySQL propres pour besoins réels.',
+      signal: 'Construire vite sans sacrifier la maintenabilité.',
+    },
+    {
+      title: 'Systèmes & réseaux',
+      period: 'Étape 03',
+      description:
+        'Adresses IP, DNS, HTTP, SSH, pare-feu, architecture client-serveur et diagnostics réseau.',
+      signal: 'Savoir pourquoi une application répond ou tombe.',
+    },
+    {
+      title: 'Cloud engineering',
+      period: 'Étape 04',
+      description:
+        'Déploiement, stockage, compute, observabilité, automatisation et bases AWS en progression active.',
+      signal: 'Préparer des produits fiables et évolutifs.',
+    },
+    {
+      title: 'Cybersécurité',
+      period: 'Étape 05',
+      description:
+        'OWASP, durcissement, secrets, sauvegardes, signatures HMAC et réflexes de défense applicative.',
+      signal: 'Livrer avec une vraie conscience du risque.',
+    },
+  ] satisfies JourneyStep[],
   skills: [
     {
       title: 'Frontend',
       icon: 'code' as IconName,
+      description: 'Interfaces modernes, responsive et accessibles.',
       skills: [
-        { name: 'HTML5', level: 80 },
-        { name: 'CSS3', level: 80 },
-        { name: 'JavaScript', level: 70 },
-        { name: 'React', level: 50 },
+        { name: 'HTML5 / CSS3', level: 86 },
+        { name: 'JavaScript', level: 74 },
+        { name: 'React + TypeScript', level: 64 },
+        { name: 'UI responsive', level: 78 },
       ],
     },
     {
       title: 'Backend',
       icon: 'database' as IconName,
+      description: 'Logique métier, API, données et sécurité de base.',
       skills: [
-        { name: 'PHP natif MVC', level: 80 },
-        { name: 'Node.js + Express.js', level: 60 },
-        { name: 'MySQL', level: 70 },
-        { name: 'PostgreSQL', level: 50 },
+        { name: 'PHP natif MVC', level: 82 },
+        { name: 'Node.js / Express', level: 58 },
+        { name: 'MySQL', level: 72 },
+        { name: 'API REST', level: 62 },
       ],
     },
     {
-      title: 'Systèmes & Cloud',
-      icon: 'cloud' as IconName,
-      badge: 'En formation active',
+      title: 'Linux',
+      icon: 'terminal' as IconName,
+      badge: 'En progression',
+      description: 'Administration, CLI et bases serveur.',
       skills: [
-        { name: 'Linux Ubuntu Server', level: 60 },
-        { name: 'Git & GitHub', level: 70 },
-        { name: 'AWS Cloud', level: 40 },
-        { name: 'Cybersécurité', level: 35 },
+        { name: 'Ubuntu Server', level: 64 },
+        { name: 'Shell & permissions', level: 66 },
+        { name: 'Systemd / packages', level: 52 },
+        { name: 'SSH & logs', level: 58 },
+      ],
+    },
+    {
+      title: 'Réseaux',
+      icon: 'globe' as IconName,
+      description: 'Fondations réseau pour comprendre le web en profondeur.',
+      skills: [
+        { name: 'TCP/IP', level: 54 },
+        { name: 'DNS / HTTP', level: 62 },
+        { name: 'Firewall basics', level: 46 },
+        { name: 'Diagnostic réseau', level: 50 },
+      ],
+    },
+    {
+      title: 'Cloud',
+      icon: 'cloud' as IconName,
+      badge: 'Objectif 2026',
+      description: 'Déploiement et architecture cloud en construction.',
+      skills: [
+        { name: 'AWS fundamentals', level: 42 },
+        { name: 'Vercel deploy', level: 70 },
+        { name: 'Storage / compute', level: 40 },
+        { name: 'Monitoring basics', level: 36 },
+      ],
+    },
+    {
+      title: 'Outils DevOps',
+      icon: 'rocket' as IconName,
+      description: 'Workflow propre, versions et automatisation.',
+      skills: [
+        { name: 'Git & GitHub', level: 76 },
+        { name: 'NPM / Vite', level: 70 },
+        { name: 'CI/CD basics', level: 38 },
+        { name: 'Documentation', level: 68 },
       ],
     },
   ] satisfies SkillGroup[],
   projects: [
     {
       title: 'TechShop Africa',
-      badge: 'Projet phare',
+      badge: 'E-commerce local',
       image: '/project-techshop.svg',
       description:
-        'Plateforme e-commerce complète en PHP natif avec paiement Mobile Money via QR Code sécurisé HMAC-SHA256, dashboard administrateur et gestion des livraisons.',
-      tech: ['PHP', 'MySQL', 'JavaScript', 'Kkiapay', 'HMAC-SHA256'],
+        'Plateforme e-commerce en PHP natif avec panier, dashboard administrateur, livraison et paiement Mobile Money sécurisé par QR Code et HMAC-SHA256.',
+      tech: ['PHP', 'MySQL', 'JavaScript', 'Kkiapay', 'HMAC'],
+      status: 'Projet phare',
+      focus: 'Commerce local au Bénin',
     },
     {
       title: 'Dynamique Photo Studio',
-      badge: 'Site client en ligne',
+      badge: 'Client réel',
       image: '/project-dynamique.png',
       description:
-        'Site vitrine moderne pour un studio photo professionnel, avec hero immersif, navigation claire, présentation des services, galerie et contact.',
-      tech: ['React', 'TypeScript', 'CSS', 'Vite', 'Responsive'],
+        'Site vitrine moderne pour studio photo professionnel, avec hero immersif, galerie, services, contact et optimisation mobile.',
+      tech: ['React', 'TypeScript', 'Vite', 'Responsive'],
       liveUrl: 'https://dynamiquestudio.freedeldev.online/',
       sourceUrl: 'https://github.com/Freedeldev/DynamiqueStudio',
+      status: 'En ligne',
+      focus: 'Branding & conversion',
     },
     {
-      title: 'Portfolio Personnel',
-      badge: 'Projet vitrine',
+      title: 'Linux Server Lab',
+      badge: 'Projet Linux',
       image: '/project-portfolio.svg',
       description:
-        'Portfolio responsive présentant le parcours, les compétences, les services et les réalisations de Freedel.',
-      tech: ['React', 'TypeScript', 'Vite', 'SEO'],
+        'Laboratoire personnel pour pratiquer SSH, utilisateurs, permissions, services, logs, firewall et déploiement web sur Ubuntu Server.',
+      tech: ['Linux', 'Ubuntu', 'SSH', 'Nginx', 'Bash'],
+      status: 'En construction',
+      focus: 'Administration système',
+    },
+    {
+      title: 'Network Notes',
+      badge: 'Systèmes & réseaux',
+      image: '/project-portfolio.svg',
+      description:
+        'Base de connaissances structurée sur TCP/IP, DNS, HTTP, commandes de diagnostic et scénarios de panne côté serveur.',
+      tech: ['Réseaux', 'DNS', 'HTTP', 'Docs', 'Troubleshooting'],
+      status: 'Roadmap',
+      focus: 'Compréhension réseau',
+    },
+    {
+      title: 'Cloud Deploy Blueprint',
+      badge: 'Futur projet cloud',
+      image: '/project-portfolio.svg',
+      description:
+        'Blueprint de déploiement pour une application React/API avec variables d’environnement, monitoring, sauvegardes et checklist sécurité.',
+      tech: ['AWS', 'Vercel', 'CI/CD', 'Security', 'Monitoring'],
+      status: 'Prévu',
+      focus: 'Cloud engineering',
+    },
+    {
+      title: 'Portfolio Premium',
+      badge: 'Personal branding',
+      image: '/og-image.svg',
+      description:
+        'Refonte complète du portfolio avec React, TypeScript, TailwindCSS, Framer Motion, SEO et design premium orienté freelance.',
+      tech: ['React', 'TypeScript', 'Tailwind', 'Motion', 'SEO'],
+      status: 'Actuel',
+      focus: 'Crédibilité professionnelle',
     },
   ] satisfies Project[],
   services: [
     {
       title: 'Création de sites web',
       description:
-        'Sites vitrines, e-commerce et portfolios développés sur mesure en PHP ou React, adaptés à votre activité.',
+        'Sites vitrines, portfolios et plateformes e-commerce développés sur mesure avec une interface claire et responsive.',
       icon: 'code' as IconName,
     },
     {
       title: 'Intégration Mobile Money',
       description:
-        'Paiement MTN, Moov ou Celtiis via Kkiapay, avec QR Code sécurisé pour e-commerce au Bénin.',
+        'Paiement MTN, Moov ou Celtiis via Kkiapay, avec QR Code sécurisé pour e-commerce local.',
       icon: 'wallet' as IconName,
-    },
-    {
-      title: 'Formation & accompagnement',
-      description:
-        'Cours particuliers et accompagnement JavaScript, PHP ou Linux pour débutants francophones.',
-      icon: 'book' as IconName,
     },
     {
       title: 'Maintenance & corrections',
       description:
-        'Correction de bugs, mises à jour de contenu et amélioration de sites existants.',
+        'Correction de bugs, amélioration mobile, optimisation de performance et mise à jour de contenu.',
       icon: 'terminal' as IconName,
-    },
-    {
-      title: 'Refonte & UI moderne',
-      description:
-        'Modernisation du design, responsive mobile et amélioration de l’expérience utilisateur.',
-      icon: 'globe' as IconName,
-    },
-    {
-      title: 'API & backends',
-      description:
-        'Développement d’API REST, bases de données et logique métier pour applications web.',
-      icon: 'database' as IconName,
     },
   ] satisfies Service[],
   contact: {
@@ -265,7 +377,7 @@ export const portfolio = {
       'Bonjour Freedel, je vous contacte depuis votre portfolio.',
     handle: '@freedelcode',
     availability:
-      'Disponible pour projets freelance web, stages et opportunités professionnelles.',
+      'Disponible pour projets freelance web, stages et opportunités junior en développement, systèmes, cloud ou cybersécurité.',
   },
   socials: [
     {

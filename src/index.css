@@ -1,3 +1,185 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, "Liberation Mono", monospace;
+}
+
+:root {
+  color-scheme: light;
+  font-family: var(--font-sans);
+}
+
+:root.dark {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background: #f8fafc;
+  color: #09090b;
+  font-family: var(--font-sans);
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root.dark body {
+  background: #050507;
+  color: #fafafa;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: rgba(56, 189, 248, 0.28);
+}
+
 #root {
   min-height: 100svh;
+}
+
+@layer components {
+  .section-band {
+    @apply mx-auto w-full max-w-7xl scroll-mt-24 px-4 py-20 sm:px-6 lg:px-8 lg:py-28;
+  }
+
+  .section-kicker {
+    @apply inline-flex rounded-md border border-sky-400/25 bg-sky-400/10 px-3 py-1.5 text-sm font-black uppercase text-sky-700 dark:text-cyan-200;
+  }
+
+  .glass-card {
+    @apply rounded-lg border border-zinc-950/10 bg-white/72 shadow-sm shadow-zinc-950/5 backdrop-blur-xl transition dark:border-white/10 dark:bg-white/[0.052] dark:shadow-black/20;
+  }
+
+  .nav-link {
+    @apply inline-flex min-h-10 items-center justify-center rounded-md px-3 text-sm font-bold text-zinc-600 transition hover:bg-zinc-950/[0.04] hover:text-zinc-950 dark:text-zinc-400 dark:hover:bg-white/[0.07] dark:hover:text-white;
+  }
+
+  .nav-link-active {
+    @apply bg-zinc-950 text-white shadow-lg shadow-sky-500/10 hover:bg-zinc-950 hover:text-white dark:bg-white dark:text-zinc-950 dark:hover:bg-white dark:hover:text-zinc-950;
+  }
+
+  .icon-button {
+    @apply inline-flex h-10 w-10 items-center justify-center rounded-md border border-zinc-950/10 bg-white/70 text-zinc-700 transition hover:-translate-y-0.5 hover:border-sky-400/40 hover:text-sky-600 dark:border-white/10 dark:bg-white/[0.06] dark:text-zinc-300 dark:hover:text-cyan-200;
+  }
+
+  .button-primary,
+  .button-secondary,
+  .button-ghost {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-md px-5 text-sm font-black transition focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2 focus-visible:ring-offset-white dark:focus-visible:ring-offset-zinc-950;
+  }
+
+  .button-primary {
+    @apply bg-zinc-950 text-white shadow-lg shadow-sky-500/15 hover:-translate-y-0.5 hover:bg-zinc-800 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-200;
+  }
+
+  .button-secondary {
+    @apply border border-zinc-950/10 bg-white/72 text-zinc-950 hover:-translate-y-0.5 hover:border-sky-400/45 hover:text-sky-700 dark:border-white/10 dark:bg-white/[0.06] dark:text-white dark:hover:text-cyan-200;
+  }
+
+  .button-ghost {
+    @apply bg-transparent text-zinc-700 hover:-translate-y-0.5 hover:bg-zinc-950/[0.04] hover:text-zinc-950 dark:text-zinc-300 dark:hover:bg-white/[0.06] dark:hover:text-white;
+  }
+
+  .terminal-card {
+    @apply overflow-hidden rounded-lg border border-white/10 bg-[#08080b]/92 text-white shadow-2xl shadow-sky-500/10 backdrop-blur-2xl;
+  }
+
+  .field-label {
+    @apply grid gap-2 text-sm font-bold text-zinc-700 dark:text-zinc-300;
+  }
+
+  .field-input {
+    @apply w-full rounded-md border border-zinc-950/10 bg-white/80 px-4 py-3 text-zinc-950 outline-none transition placeholder:text-zinc-400 focus:border-sky-400 focus:ring-4 focus:ring-sky-400/10 dark:border-white/10 dark:bg-white/[0.055] dark:text-white;
+  }
+
+  .contact-link,
+  .footer-link {
+    @apply inline-flex min-h-10 items-center gap-2 rounded-md text-sm font-bold text-zinc-700 transition hover:text-sky-700 dark:text-zinc-300 dark:hover:text-cyan-200;
+  }
+}
+
+.hero-role {
+  margin-top: 1rem;
+  min-height: 2rem;
+  font-family: var(--font-mono);
+  font-size: clamp(1rem, 1.6vw, 1.2rem);
+  font-weight: 800;
+  color: #2563eb;
+}
+
+:root.dark .hero-role {
+  color: #67e8f9;
+}
+
+.hero-role-cursor,
+.terminal-cursor {
+  display: inline-block;
+  width: 0.62em;
+  height: 1.15em;
+  margin-left: 0.15em;
+  transform: translateY(0.16em);
+  background: currentColor;
+  animation: cursor-blink 1s steps(1) infinite;
+}
+
+.terminal-cursor {
+  width: 0.55em;
+  height: 1em;
+  color: #67e8f9;
+}
+
+@keyframes cursor-blink {
+  0%,
+  48% {
+    opacity: 1;
+  }
+
+  49%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
